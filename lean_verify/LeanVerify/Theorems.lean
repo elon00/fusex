@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms fusex_reentrancy_blocked
+#print axioms fusex_underpaid_rejected
+#print axioms fusex_zero_owner_rejected
+#print axioms fusex_mint_preserves_cap
+#print axioms fusex_mint_conserves_supply_diff
+end LeanVerify
